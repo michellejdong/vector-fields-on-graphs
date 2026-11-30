@@ -1,0 +1,2 @@
+# Keep the published notebook's original line endings.
+*.nb -text
